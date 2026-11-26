@@ -5,9 +5,9 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://mannachat.vercel.ap
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Manna Chat — sua porção diária da Palavra",
+  title: "Manna Chat — leia, entenda e viva a Bíblia em 5 minutos por dia",
   description:
-    "Pergunte à Bíblia e receba respostas com versículos de verdade, um devocional por dia e orações para o que você está sentindo.",
+    "Para quem ama a Deus mas não consegue manter a leitura da Bíblia: um devocional curto por dia, explicação simples e respostas na hora quando você não entende ou quando a vida aperta.",
   applicationName: "Manna Chat",
   appleWebApp: {
     capable: true,
@@ -19,9 +19,9 @@ export const metadata: Metadata = {
     apple: "/icons/apple-touch-icon.png",
   },
   openGraph: {
-    title: "Manna Chat — sua porção diária da Palavra",
+    title: "Você ama a Deus. Só não consegue ler a Bíblia todo dia?",
     description:
-      "Pergunte à Bíblia, receba um devocional por dia e orações para o que você está sentindo. Entre na lista de espera.",
+      "Comece 2027 na Palavra com 5 minutos por dia. Os 100 primeiros da lista garantem preço de fundador.",
     url: siteUrl,
     siteName: "Manna Chat",
     locale: "pt_BR",

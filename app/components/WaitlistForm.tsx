@@ -46,13 +46,13 @@ export default function WaitlistForm() {
   if (status === "done") {
     const link = `${window.location.origin}/?ref=indicacao`;
     const msg = encodeURIComponent(
-      `Entrei na lista do Manna Chat, um app para conversar sobre a Bíblia e receber um devocional por dia. Entra também: ${link}`
+      `Vou começar 2027 lendo a Bíblia com o Manna Chat: 5 minutos por dia, com explicação e alguém pra tirar dúvidas. Os 100 primeiros pagam preço de fundador. Bora junto? ${link}`
     );
     return (
       <div className="card done">
         <h3>Você está na lista! 🙏</h3>
         <p>
-          Vamos avisar você assim que o Manna Chat abrir. Os 100 primeiros garantem o preço de fundador.
+          Seu lugar na lista está garantido. Vamos avisar você no dia da abertura, no fim de dezembro. Enquanto isso, quem você conhece também está tentando manter a leitura da Bíblia?
         </p>
         <a className="btn btn-whats" href={`https://wa.me/?text=${msg}`} target="_blank" rel="noopener">
           Convidar alguém pelo WhatsApp
@@ -89,7 +89,7 @@ export default function WaitlistForm() {
       </label>
       {status === "error" && <p className="error">{error}</p>}
       <button className="btn" type="submit" disabled={status === "sending"}>
-        {status === "sending" ? "Enviando..." : "Quero entrar na lista"}
+        {status === "sending" ? "Enviando..." : "Quero meu lugar de fundador"}
       </button>
     </form>
   );
